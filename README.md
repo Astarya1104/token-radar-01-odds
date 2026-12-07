@@ -1,8 +1,8 @@
-# token-radar — a launch radar for the 758 protocols of the DefiLlama snapshot
+# token-radar
 
-[![token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/competitions/token-radar-01)
-[![rank](https://make.fun/badge/token-radar-01/rokudai133/token-radar/rank.svg)](https://make.fun/competitions/token-radar-01)
-[![reward](https://make.fun/badge/token-radar-01/rokudai133/token-radar/reward.svg)](https://make.fun/competitions/token-radar-01)
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/rokudai133/token-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/rokudai133/token-radar/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
 
 Reads one sealed DefiLlama snapshot and answers a single question: **of the protocols that have not
 launched a token yet, which ones are the most likely to, and what does acting on that cost you if the
@@ -97,3 +97,7 @@ gitignored `output/`.
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards</sub>
